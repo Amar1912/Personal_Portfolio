@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gym Web — Demo</title>
+  <link rel="stylesheet" href="/projects/gym-web/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">FitWave Gym</h1>
+      <nav>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#membership">Membership</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Get fit. Stay strong.</h2>
+      <p>Responsive gym landing page demo built with HTML, CSS and vanilla JavaScript.</p>
+      <a class="btn" href="#membership">Join Now</a>
+    </section>
+
+    <section id="classes" class="cards">
+      <article>
+        <h3>Yoga</h3>
+        <p>Improve flexibility and balance with our yoga sessions.</p>
+      </article>
+      <article>
+        <h3>Strength</h3>
+        <p>Weight training and structured programs for strength gains.</p>
+      </article>
+      <article>
+        <h3>Cardio</h3>
+        <p>High intensity interval training to boost endurance.</p>
+      </article>
+    </section>
+
+    <section id="trainers" class="trainers">
+      <h2>Meet Our Trainers</h2>
+      <div class="trainer-list">
+        <div class="trainer">
+          <div class="avatar">JD</div>
+          <h4>Jane Doe</h4>
+          <p>Strength & Conditioning</p>
+        </div>
+        <div class="trainer">
+          <div class="avatar">MK</div>
+          <h4>Mike King</h4>
+          <p>Yoga & Mobility</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="membership" class="membership">
+      <h2>Membership</h2>
+      <form id="membershipForm">
+        <label>
+          Name
+          <input name="name" required />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          Plan
+          <select name="plan">
+            <option>Monthly</option>
+            <option>Quarterly</option>
+            <option>Yearly</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Submit</button>
+        <p id="formMsg" class="muted"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© FitWave Gym — Demo</div>
+  </footer>
+
+  <script src="/projects/gym-web/script.js"></script>
+</body>
+</html>
